@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velocity Systems Booking Page</title>
+   <style>
+    .td{ text-align: center;}
+   </style>
+</head>
+<body>
+    <!-- after clicking on submit button the user is directed to thanks page -->
+<form action="./thanks.html" style="text-align: center;border: 200px ;border-color: black;"> 
+<h1>BOOK YOUR DREAM LAPTOP</h1>
+<h2>YOUR INFO</h2>
+<fieldset>
+    <!-- here user enter thier detais and they are in form so system gives error -->
+        <legend>Login Details</legend>       
+        <table>
+         <tr>
+    <td><label for="name">USERNAME</label></td>
+   <td> 
+<input type="text" name="username" id="name" maxlength="30" placeholder="Enter your name" required>
+                </td></tr><tr>
+    <td><label for="email">EMAIL</label></td>
+<td>
+<input type="email" name="email" id="email" placeholder="Enter your email" maxlength="30" required>   </td>
+ </tr>
+   <tr>
+      <td><label for="password">PASSWORD</label></td>
+    <td>
+  <input type="password" name="password" id="password" maxlength="8" placeholder="Enter your password" required>
+    </td>
+     </tr>
+  <tr>
+    <td><label for="adress">ADDRESS</label></td>
+                <td>
+    <input type="text" name="adress" id="adress" placeholder="Your adress">
+       </td>
+          </tr>
+        </table>
+    </fieldset>
+
+    <h2>YOUR LAPTOP INFO</h2>
+    <table>
+        <tr>
+    <td><label for="laptop">SELECT MODEL</label></td>
+   <td>
+    <!-- for dropdown menu -->
+  <select name="laptop" id="laptop">
+<option value="1">Velocity Apex Stream</option>
+  <option value="2">Velocity QuantumShift</option>
+     <option value="3">Velocity Nexus Forge</option>
+   <option value="4">Velocity HyperTask Pro</option>
+   <option value="5">Velocity Core X-Factor</option>
+      </select>
+            </td>
+        </tr>
+        <tr>
+ <td><h4>Colour</h4></td>
+ <td>
+ <label>Black <input type="radio" name="lap1" value="black"></label>
+ <label>Chromium <input type="radio" name="lap1" value="chromium"></label>
+     </td> 
+ </tr>
+        <tr>
+     <td><label for="date">Delivery Date</label></td>
+         <td>
+  <input type="date" name="date" id="data" required>
+         </td>
+        </tr>
+        <tr>
+
+<td colspan="2">
+ <button type="submit"><img src="./IMAGES/009.jpeg" alt="Bus image for submit" width="100px" height="50px">
+     </button>
+ </td>
+       </tr>
+</table>
+</form>
+<!-- the footer  -->
+<footer style="text-align: center;">
+    <button>
+ <a href="./index.html" target="_blank">
+    <img src="./IMAGES/008.png" alt="Home button image" width="100px" height="100px">
+</a>
+    </button>
+</footer>
+</body>
+</html>
